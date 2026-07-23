@@ -1,0 +1,10 @@
+age=22;
+number_of_student=12;
+x=12;
+y=23;
+years=20;
+print(x+y)
+print(x*y)
+print(x/y)
+print(x-y)
+print(x**y)
